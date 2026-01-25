@@ -1,10 +1,10 @@
-# Моє Портфоліо
+# My Portfolio
 
-Це мій перший односторінковий лендинг для портфоліо.  
-Використані технології: HTML, CSS, JavaScript.
+This is my first one-page landing page for my portfolio.
+Technologies used: HTML, CSS, JavaScript.
 
-## Посилання на сайт
-[Перейти на сайт](https://MyjopFreelance.github.io/MyLanding/)
+## Website link
+[Go to website](https://MyjopFreelance.github.io/MyLanding/)
 
-## Про мене
-Я новачок у веб-розробці і хочу показати свої перші роботи.
+## About me
+I am new to web development and want to show my first works.
